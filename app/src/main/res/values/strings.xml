@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">AguaApp</string>
+    <string name="control_de_agua">CONTROL DE AGUA</string>
+    <string name="vasos_bebidos">vasos_bebidos: </string>
+    <string name="añadir_vaso">añadir_vaso</string>
+    <string name="quitar_vaso">quitar_vaso</string>
+    <string name="ver_resumen">ver_resumen</string>
+    <string name="resumen">RESUMEN</string>
+    <string name="vasos_consumidos">vasos consumidos</string>
+    <string name="objetivo_alcanzado">¡Objetivo alcanzado!</string>
+    <string name="te_faltan_vasos">Te faltan vasos para alcanzar el objetivo</string>
+    <string name="volver">Volver</string>
+</resources>
